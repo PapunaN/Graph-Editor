@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-04-26T20:42:07.949Z"
+  },
+  "nodes": [
+    {
+      "id": "cdn",
+      "type": "component",
+      "position": {
+        "x": 200,
+        "y": 50
+      },
+      "data": {
+        "label": "CDN Edge"
+      }
+    },
+    {
+      "id": "lb",
+      "type": "component",
+      "position": {
+        "x": 550,
+        "y": 50
+      },
+      "data": {
+        "label": "Web Load Balancer"
+      }
+    },
+    {
+      "id": "dns",
+      "type": "entity",
+      "position": {
+        "x": 50,
+        "y": 200
+      },
+      "data": {
+        "label": "DNS Provider"
+      }
+    },
+    {
+      "id": "waf",
+      "type": "component",
+      "position": {
+        "x": 550,
+        "y": 200
+      },
+      "data": {
+        "label": "Web App Firewall"
+      }
+    },
+    {
+      "id": "apigw",
+      "type": "component",
+      "position": {
+        "x": 550,
+        "y": 360
+      },
+      "data": {
+        "label": "API Gateway"
+      }
+    },
+    {
+      "id": "auth",
+      "type": "component",
+      "position": {
+        "x": 100,
+        "y": 520
+      },
+      "data": {
+        "label": "Auth Service"
+      }
+    },
+    {
+      "id": "user-svc",
+      "type": "component",
+      "position": {
+        "x": 330,
+        "y": 520
+      },
+      "data": {
+        "label": "User Service"
+      }
+    },
+    {
+      "id": "order-svc",
+      "type": "component",
+      "position": {
+        "x": 550,
+        "y": 520
+      },
+      "data": {
+        "label": "Order Service"
+      }
+    },
+    {
+      "id": "payment-svc",
+      "type": "component",
+      "position": {
+        "x": 770,
+        "y": 520
+      },
+      "data": {
+        "label": "Payment Service"
+      }
+    },
+    {
+      "id": "notif-svc",
+      "type": "component",
+      "position": {
+        "x": 990,
+        "y": 520
+      },
+      "data": {
+        "label": "Notification Service"
+      }
+    },
+    {
+      "id": "user-db",
+      "type": "entity",
+      "position": {
+        "x": 100,
+        "y": 680
+      },
+      "data": {
+        "label": "User DB"
+      }
+    },
+    {
+      "id": "redis",
+      "type": "component",
+      "position": {
+        "x": 330,
+        "y": 680
+      },
+      "data": {
+        "label": "Redis Cache"
+      }
+    },
+    {
+      "id": "order-db",
+      "type": "entity",
+      "position": {
+        "x": 550,
+        "y": 680
+      },
+      "data": {
+        "label": "Order DB"
+      }
+    },
+    {
+      "id": "payment-db",
+      "type": "entity",
+      "position": {
+        "x": 770,
+        "y": 680
+      },
+      "data": {
+        "label": "Payment DB"
+      }
+    },
+    {
+      "id": "kafka",
+      "type": "component",
+      "position": {
+        "x": 990,
+        "y": 680
+      },
+      "data": {
+        "label": "Kafka Queue"
+      }
+    },
+    {
+      "id": "email-provider",
+      "type": "entity",
+      "position": {
+        "x": 1200,
+        "y": 520
+      },
+      "data": {
+        "label": "Email Provider"
+      }
+    },
+    {
+      "id": "prometheus",
+      "type": "component",
+      "position": {
+        "x": 100,
+        "y": 840
+      },
+      "data": {
+        "label": "Prometheus"
+      }
+    },
+    {
+      "id": "elk",
+      "type": "component",
+      "position": {
+        "x": 330,
+        "y": 840
+      },
+      "data": {
+        "label": "ELK Stack"
+      }
+    },
+    {
+      "id": "backup",
+      "type": "component",
+      "position": {
+        "x": 770,
+        "y": 840
+      },
+      "data": {
+        "label": "Backup Service"
+      }
+    },
+    {
+      "id": "ext-payment",
+      "type": "entity",
+      "position": {
+        "x": 990,
+        "y": 840
+      },
+      "data": {
+        "label": "External Payment GW"
+      }
+    },
+    {
+      "id": "oncall-team",
+      "type": "entity",
+      "position": {
+        "x": 200,
+        "y": 1000
+      },
+      "data": {
+        "label": "On-call Team"
+      }
+    },
+    {
+      "id": "security-team",
+      "type": "entity",
+      "position": {
+        "x": 600,
+        "y": 1000
+      },
+      "data": {
+        "label": "Security Team"
+      }
+    },
+    {
+      "id": "ev-high-cpu",
+      "type": "event",
+      "position": {
+        "x": 1350,
+        "y": 360
+      },
+      "data": {
+        "label": "ALERT: High CPU on API GW"
+      }
+    },
+    {
+      "id": "ev-5xx-rate",
+      "type": "event",
+      "position": {
+        "x": 1550,
+        "y": 360
+      },
+      "data": {
+        "label": "ALERT: Elevated 5xx Error Rate"
+      }
+    },
+    {
+      "id": "ev-payment-down",
+      "type": "event",
+      "position": {
+        "x": 1350,
+        "y": 520
+      },
+      "data": {
+        "label": "INCIDENT: Payment Service Unavailable"
+      }
+    },
+    {
+      "id": "ev-auth-restart",
+      "type": "event",
+      "position": {
+        "x": 1550,
+        "y": 520
+      },
+      "data": {
+        "label": "RESOLVED: Auth Service Restarted"
+      }
+    },
+    {
+      "id": "ev-failover",
+      "type": "event",
+      "position": {
+        "x": 1350,
+        "y": 680
+      },
+      "data": {
+        "label": "ACTION: Traffic Failover Initiated"
+      }
+    },
+    {
+      "id": "ev-cache-flush",
+      "type": "event",
+      "position": {
+        "x": 1550,
+        "y": 680
+      },
+      "data": {
+        "label": "ACTION: Redis Cache Flushed"
+      }
+    },
+    {
+      "id": "ev-db-pool",
+      "type": "event",
+      "position": {
+        "x": 1350,
+        "y": 840
+      },
+      "data": {
+        "label": "ALERT: DB Connection Pool Exhausted"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-cdn-lb",
+      "source": "cdn",
+      "target": "lb",
+      "label": "routes_to"
+    },
+    {
+      "id": "e-dns-lb",
+      "source": "dns",
+      "target": "lb",
+      "label": "resolves_to"
+    },
+    {
+      "id": "e-lb-waf",
+      "source": "lb",
+      "target": "waf",
+      "label": "forwards_to"
+    },
+    {
+      "id": "e-waf-apigw",
+      "source": "waf",
+      "target": "apigw",
+      "label": "forwards_to"
+    },
+    {
+      "id": "e-apigw-auth",
+      "source": "apigw",
+      "target": "auth",
+      "label": "authenticates_via"
+    },
+    {
+      "id": "e-apigw-user",
+      "source": "apigw",
+      "target": "user-svc",
+      "label": "routes_to"
+    },
+    {
+      "id": "e-apigw-order",
+      "source": "apigw",
+      "target": "order-svc",
+      "label": "routes_to"
+    },
+    {
+      "id": "e-apigw-payment",
+      "source": "apigw",
+      "target": "payment-svc",
+      "label": "routes_to"
+    },
+    {
+      "id": "e-apigw-notif",
+      "source": "apigw",
+      "target": "notif-svc",
+      "label": "routes_to"
+    },
+    {
+      "id": "e-auth-userdb",
+      "source": "auth",
+      "target": "user-db",
+      "label": "reads_from"
+    },
+    {
+      "id": "e-auth-redis",
+      "source": "auth",
+      "target": "redis",
+      "label": "caches_in"
+    },
+    {
+      "id": "e-user-userdb",
+      "source": "user-svc",
+      "target": "user-db",
+      "label": "reads_writes"
+    },
+    {
+      "id": "e-user-redis",
+      "source": "user-svc",
+      "target": "redis",
+      "label": "caches_in"
+    },
+    {
+      "id": "e-order-orderdb",
+      "source": "order-svc",
+      "target": "order-db",
+      "label": "reads_writes"
+    },
+    {
+      "id": "e-order-kafka",
+      "source": "order-svc",
+      "target": "kafka",
+      "label": "publishes_to"
+    },
+    {
+      "id": "e-payment-paymentdb",
+      "source": "payment-svc",
+      "target": "payment-db",
+      "label": "reads_writes"
+    },
+    {
+      "id": "e-payment-extgw",
+      "source": "payment-svc",
+      "target": "ext-payment",
+      "label": "calls"
+    },
+    {
+      "id": "e-payment-kafka",
+      "source": "payment-svc",
+      "target": "kafka",
+      "label": "publishes_to"
+    },
+    {
+      "id": "e-kafka-notif",
+      "source": "kafka",
+      "target": "notif-svc",
+      "label": "triggers"
+    },
+    {
+      "id": "e-notif-email",
+      "source": "notif-svc",
+      "target": "email-provider",
+      "label": "sends_via"
+    },
+    {
+      "id": "e-prom-apigw",
+      "source": "prometheus",
+      "target": "apigw",
+      "label": "monitors"
+    },
+    {
+      "id": "e-prom-auth",
+      "source": "prometheus",
+      "target": "auth",
+      "label": "monitors"
+    },
+    {
+      "id": "e-prom-payment",
+      "source": "prometheus",
+      "target": "payment-svc",
+      "label": "monitors"
+    },
+    {
+      "id": "e-elk-apigw",
+      "source": "elk",
+      "target": "apigw",
+      "label": "aggregates_logs"
+    },
+    {
+      "id": "e-elk-payment",
+      "source": "elk",
+      "target": "payment-svc",
+      "label": "aggregates_logs"
+    },
+    {
+      "id": "e-elk-order",
+      "source": "elk",
+      "target": "order-svc",
+      "label": "aggregates_logs"
+    },
+    {
+      "id": "e-backup-orderdb",
+      "source": "backup",
+      "target": "order-db",
+      "label": "backs_up"
+    },
+    {
+      "id": "e-backup-paymentdb",
+      "source": "backup",
+      "target": "payment-db",
+      "label": "backs_up"
+    },
+    {
+      "id": "e-apigw-highcpu",
+      "source": "apigw",
+      "target": "ev-high-cpu",
+      "label": "triggered"
+    },
+    {
+      "id": "e-prom-highcpu",
+      "source": "prometheus",
+      "target": "ev-high-cpu",
+      "label": "detected"
+    },
+    {
+      "id": "e-highcpu-5xx",
+      "source": "ev-high-cpu",
+      "target": "ev-5xx-rate",
+      "label": "caused"
+    },
+    {
+      "id": "e-apigw-5xx",
+      "source": "apigw",
+      "target": "ev-5xx-rate",
+      "label": "triggered"
+    },
+    {
+      "id": "e-elk-5xx",
+      "source": "elk",
+      "target": "ev-5xx-rate",
+      "label": "detected"
+    },
+    {
+      "id": "e-payment-incident",
+      "source": "payment-svc",
+      "target": "ev-payment-down",
+      "label": "affected"
+    },
+    {
+      "id": "e-prom-incident",
+      "source": "prometheus",
+      "target": "ev-payment-down",
+      "label": "detected"
+    },
+    {
+      "id": "e-security-incident",
+      "source": "security-team",
+      "target": "ev-payment-down",
+      "label": "investigating"
+    },
+    {
+      "id": "e-incident-failover",
+      "source": "ev-payment-down",
+      "target": "ev-failover",
+      "label": "triggered"
+    },
+    {
+      "id": "e-oncall-failover",
+      "source": "oncall-team",
+      "target": "ev-failover",
+      "label": "executed"
+    },
+    {
+      "id": "e-paymentdb-dbpool",
+      "source": "payment-db",
+      "target": "ev-db-pool",
+      "label": "triggered"
+    },
+    {
+      "id": "e-incident-dbpool",
+      "source": "ev-payment-down",
+      "target": "ev-db-pool",
+      "label": "correlates_with"
+    },
+    {
+      "id": "e-oncall-cacheflush",
+      "source": "oncall-team",
+      "target": "ev-cache-flush",
+      "label": "executed"
+    },
+    {
+      "id": "e-cacheflush-redis",
+      "source": "ev-cache-flush",
+      "target": "redis",
+      "label": "performed_on"
+    },
+    {
+      "id": "e-auth-authrestart",
+      "source": "auth",
+      "target": "ev-auth-restart",
+      "label": "resolved_by"
+    },
+    {
+      "id": "e-oncall-authrestart",
+      "source": "oncall-team",
+      "target": "ev-auth-restart",
+      "label": "executed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format": "neo4j",
+  "nodes": [
+    {
+      "elementId": "4:xx:0",
+      "labels": ["Server"],
+      "properties": { "name": "Server A" }
+    },
+    {
+      "elementId": "4:xx:1",
+      "labels": ["Server"],
+      "properties": { "name": "Server B" }
+    }
+  ],
+  "relationships": [
+    {
+      "elementId": "5:yy:0",
+      "type": "DEPENDS_ON",
+      "startNodeElementId": "4:xx:0",
+      "endNodeElementId": "4:xx:1"
+    }
+  ]
+}
